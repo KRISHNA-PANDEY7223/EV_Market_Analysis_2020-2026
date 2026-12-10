@@ -377,7 +377,7 @@ Through detailed EDA and Power BI dashboard development, the project highlights 
 
 ## ⭐ If You Like This Project
 
-If you found this project helpful or interesting, please consider giving the repository a **Star ⭐**. Your support helps showcase the project and motivates future improvements! 🚀
+If you found this project helpful or interesting, please consider giving the repository a **Star ⭐**. 
 
 Model Performance Summary\
 Context: The model was trained on a small dataset (\~2,000 rows). Between the first and second runs, 83 weakly correlated features were removed (dropping the column count from 122 down to 39) based on a Pandas .corr() threshold filter (removing variables with correlation scores around 0.14–0.16).\
