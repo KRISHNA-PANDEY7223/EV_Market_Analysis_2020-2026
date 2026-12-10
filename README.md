@@ -325,19 +325,18 @@ The model serves as an introductory machine learning implementation to understan
 
 ### Executive Dashboard
 
-(Add Screenshot Here)
+<img width="1117" height="667" alt="स्क्रीनशॉट 2026-06-23 164127" src="https://github.com/user-attachments/assets/c0c3516d-56ed-441a-bb0c-dbf0eb3acf04" />
+
 
 ### Brand Performance Dashboard
 
-(Add Screenshot Here)
+<img width="1117" height="672" alt="स्क्रीनशॉट 2026-06-23 170236" src="https://github.com/user-attachments/assets/2c389730-6a63-44c0-9bf1-c7363e0d6ebc" />
+
 
 ### Sales Analysis Dashboard
 
-(Add Screenshot Here)
+<img width="1120" height="676" alt="स्क्रीनशॉट 2026-06-23 170259" src="https://github.com/user-attachments/assets/54b21c0c-ce40-4d48-a31c-b7497f26c413" />
 
-### Pricing & Customer Insights Dashboard
-
-(Add Screenshot Here)
 
 ---
 
