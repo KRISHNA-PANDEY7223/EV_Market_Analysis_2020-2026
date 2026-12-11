@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project focuses on analyzing Electric Vehicle (EV) market data to uncover trends in vehicle pricing, performance specifications, customer satisfaction, brand performance, and market segmentation.
+This project focuses on analyzing 20,000 rows and 24 columns of Electric Vehicle (EV) market data to uncover trends in vehicle pricing, performance specifications, customer satisfaction, brand performance, and market segmentation.
 
 The primary objective of this project is to perform comprehensive Exploratory Data Analysis (EDA) and develop an interactive Power BI dashboard that provides actionable insights into the EV market. The project also includes a Linear Regression model as an introductory predictive analytics exercise to estimate EV prices based on vehicle specifications.
 
@@ -303,7 +303,7 @@ The model serves as an introductory machine learning implementation to understan
 ### Database & Querying
 
 - SQL
-- MySQL
+- PostgreSQL
 
 ### Business Intelligence
 
@@ -327,15 +327,20 @@ The model serves as an introductory machine learning implementation to understan
 
 <img width="1117" height="667" alt="स्क्रीनशॉट 2026-06-23 164127" src="https://github.com/user-attachments/assets/c0c3516d-56ed-441a-bb0c-dbf0eb3acf04" />
 
+---
+
 
 ### Brand Performance Dashboard
 
-<img width="1117" height="672" alt="स्क्रीनशॉट 2026-06-23 170236" src="https://github.com/user-attachments/assets/2c389730-6a63-44c0-9bf1-c7363e0d6ebc" />
+<img width="1152" height="702" alt="स्क्रीनशॉट 2026-12-11 182910" src="https://github.com/user-attachments/assets/13251918-69c2-4d38-9752-ebd5402c4dc1" />
+
+---
 
 
-### Sales Analysis Dashboard
+### Features And Country Wise Analysis Dashboard
 
-<img width="1120" height="676" alt="स्क्रीनशॉट 2026-06-23 170259" src="https://github.com/user-attachments/assets/54b21c0c-ce40-4d48-a31c-b7497f26c413" />
+
+<img width="1160" height="688" alt="स्क्रीनशॉट 2026-12-11 182953" src="https://github.com/user-attachments/assets/1567f792-e1d1-4e01-8ab6-45f83abde3b6" />
 
 
 ---
@@ -391,3 +396,7 @@ Final Verdict: The 39-column model is the superior choice as it achieves virtual
 Prompt to Copy/Paste into the other AI:\
 "Act as a technical writer. Based on the summary points below, write a professional, concise 'Feature Selection & Model Performance' section for a GitHub README.md file. Use Markdown tables and clean formatting."
 
+---
+
+Want to know how I made the complete Project ? 
+Do Read Here: https://thedatanotebookofkrishna.hashnode.dev/decoding-the-ev-revolution-market-analysis
